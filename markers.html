@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" /><title>PHYSICS LAB • マーカー印刷</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm;
+    }
+    body {
+      font: 12px sans-serif;
+      margin: 0;
+      color: #101928;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 80mm 80mm;
+      gap: 3mm;
+    }
+    figure {
+      margin: 0;
+      text-align: center;
+      break-inside: avoid;
+    }
+    img {
+      display: block;
+      margin: auto;
+      width: 75mm;
+      height: 75mm;
+    }
+    button {
+      float: right;
+    }
+    @media print {
+      button {
+        display: none;
+      }
+    }
+  </style>
+  <button onclick="print()">印刷する</button
+  ><b>PHYSICS LAB　／　A4・倍率 100%・黒枠の外寸を 60 mm に合わせてください</b>
+  <main>
+    <figure><img src="id0.svg" />▲ ID 0　机の基準</figure>
+    <figure><img src="id1.svg" />▲ ID 1　物体</figure>
+    <figure><img src="id2.svg" />▲ ID 2　物体</figure>
+    <figure><img src="id3.svg" />▲ ID 3　物体</figure>
+    <figure><img src="id4.svg" />▲ ID 4　物体</figure>
+    <p>
+      白い余白を含む 75 mm
+      四方で切り取ります。印刷時の上辺が奥（−Z）です。机には ID
+      0、箱や板の上面中央には ID 1〜4 を貼ります。<br /><br />登録した物体と基準を同時にカメラに映してください。
+    </p>
+  </main>
+</html>

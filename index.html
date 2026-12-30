@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>PHYSICS LAB | 物理実験室</title>
+    <script type="module" crossorigin src="./assets/index-D6HhazOW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B2xK0egR.css">
+  </head>
+  <body>
+    <header>
+      <strong><i data-lucide="orbit"></i> PHYSICS <b>LAB</b></strong>
+      <nav>
+        <button id="sim" class="on">
+          <i data-lucide="box"></i>シミュレーション</button
+        ><button id="ar"><i data-lucide="scan-line"></i>AR</button>
+      </nav>
+      <div id="actions">
+        <button id="save" title="実験記録をJSONで保存">
+          <i data-lucide="download"></i><span>記録を保存</span></button
+        ><button id="help" title="使い方">
+          <i data-lucide="circle-help"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <aside id="left">
+        <section>
+          <h3><i data-lucide="shapes"></i>物体を追加</h3>
+          <div id="palette"></div>
+        </section>
+        <section>
+          <h3><i data-lucide="layers"></i>シーン<span id="count"></span></h3>
+          <div id="list"></div>
+        </section>
+        <section id="tags">
+          <h3><i data-lucide="scan-line"></i>現実物体の登録</h3>
+          <div id="mapping"></div>
+          <label class="switch"
+            >境界を表示<input type="checkbox" id="debug"
+          /></label>
+          <p><a href="./markers.html" target="_blank">マーカーを印刷 ↗</a></p>
+        </section>
+      </aside>
+      <article>
+        <video muted autoplay playsinline></video><canvas></canvas
+        ><button id="drop">板の上に球を置く</button>
+        <div id="status" role="status"></div>
+        <div id="top">
+          <div id="scene">
+            <div class="group">
+              <i data-lucide="boxes"></i
+              ><select id="preset" aria-label="実験シーン"></select>
+            </div>
+            <small id="hint"></small>
+          </div>
+          <div class="group">
+            <button id="grid" title="グリッド">
+              <i data-lucide="grid-3x3"></i></button
+            ><button id="home" title="視点を戻す">
+              <i data-lucide="focus"></i>
+            </button>
+          </div>
+        </div>
+        <div id="dock">
+          <button id="play"></button
+          ><button id="reset" title="リセット">
+            <i data-lucide="rotate-ccw"></i></button
+          ><time>0.00 s</time
+          ><select id="speed" aria-label="再生速度">
+            <option value=".1">0.1×</option>
+            <option value=".5">0.5×</option>
+            <option value="1" selected>1×</option></select
+          ><button id="predict"><i data-lucide="route"></i>未来予測</button>
+        </div>
+        <div id="result"></div>
+        <footer>
+          <button id="add"><i data-lucide="plus"></i>追加</button
+          ><button id="edit">
+            <i data-lucide="sliders-horizontal"></i>設定
+          </button>
+        </footer>
+      </article>
+      <aside id="right">
+        <section id="env"></section>
+        <div id="props"></div>
+      </aside>
+    </main>
+    <dialog>
+      <form method="dialog">
+        <button style="float: right">✕</button>
+        <div id="info"></div>
+      </form>
+    </dialog>
+  </body>
+</html>
