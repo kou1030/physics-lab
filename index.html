@@ -8,8 +8,8 @@
     />
     <link rel="icon" href="data:," />
     <title>PHYSICS LAB | 物理実験室</title>
-    <script type="module" crossorigin src="./assets/index-D6HhazOW.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B2xK0egR.css">
+    <script type="module" crossorigin src="./assets/index-BFjMP9Mz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cls0AEnZ.css">
   </head>
   <body>
     <header>
@@ -50,6 +50,46 @@
         <video muted autoplay playsinline></video><canvas></canvas
         ><button id="drop">板の上に球を置く</button>
         <div id="status" role="status"></div>
+        <div id="freeTools">
+          <button id="free">マーカーなし</button
+          ><button id="again">全体を再登録</button
+          ><button id="edge">境界</button>
+        </div>
+        <div id="alignUI">
+          <div id="corners"></div>
+          <div id="directions">
+            カメラを固定・水平な箱や板を映す<br /><strong id="guide"></strong>
+          </div>
+          <div id="measure">
+            <div>上面と高さの実寸（cm）</div>
+            <div>
+              <label
+                >幅<input
+                  id="boxW"
+                  type="number"
+                  inputmode="decimal"
+                  value="20" /></label
+              ><label
+                >奥行<input
+                  id="boxD"
+                  type="number"
+                  inputmode="decimal"
+                  value="12" /></label
+              ><label
+                >高さ<input
+                  id="boxH"
+                  type="number"
+                  inputmode="decimal"
+                  value="6"
+              /></label>
+            </div>
+            <div>
+              <button id="cancelBox">終了</button
+              ><button id="backPoint">1つ戻る</button
+              ><button id="confirmBox">登録して球を置く</button>
+            </div>
+          </div>
+        </div>
         <div id="top">
           <div id="scene">
             <div class="group">
